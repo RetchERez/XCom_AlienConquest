@@ -16,6 +16,12 @@ Work by other people stays theirs, under their own terms. Credits are in the REA
 
 The modified OpenXcom program is distributed under the GNU General Public License. The license text and the notices of the bundled libraries are in `AlienConquest/Licenses` inside the game download. The matching source code is the [source and build kit](https://github.com/RetchERez/XCom_AlienConquest/releases/download/v1.0/AlienConquest_v1_0_Source_and_Build_Kit.zip).
 
+## Using this work
+
+The original parts of this project made by Retch are all rights reserved. You may download them and use them for personal play. Please ask first, by opening an issue, before you re-upload them, include them in another project, publish a changed version or sell them.
+
+This does not limit rights you have by law, or your rights to the modified OpenXcom program and its source under the GNU GPL, or rights that other licenses give you for third-party parts.
+
 ## No warranty
 
 This project is provided "as is", without warranty of any kind, express or implied. To the extent the law allows, the author is not liable for any damage or loss from using it, including lost saves. Keep a backup of your files.
