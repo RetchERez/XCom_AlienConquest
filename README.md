@@ -29,3 +29,7 @@ Read the [English guide](https://retcherez.github.io/XCom_AlienConquest/) or the
 Russian translation by **Generation_G_ZERO**. Alien Conquest by **RetchERezzed**.
 
 The included modified OpenXcom executable is distributed under the GNU GPL, with its matching source in the source and build kit. The packages also include notices for bundled runtime libraries and other components in `AlienConquest/Licenses`. X-COM: UFO Defense data is not included and must come from the player's own copy. This is an unofficial project and is not affiliated with the X-COM rights holders.
+
+---
+
+Unofficial fan project. Ownership, reuse and warranty: [legal notice](LEGAL.md)
