@@ -57,7 +57,7 @@ Alien Conquest by RetchERezzed. This is an unofficial fan project and is not aff
 If you encounter a problem, please include the mission or screen, what you expected, what happened, and a save from just before the issue if possible. [URL='https://github.com/RetchERez/XCom_AlienConquest/issues']Report an issue on GitHub[/URL].
 
 [B]SHA-256[/B]
-Game ZIP: DA51C0CCE8A46FE023F6991BEDD2B8688DEED232E405AFB46153952B751C432D
-Source kit: B29BA7819C7467304EF2F96AD691EA05146BDC63C0C6B73DF7E3C89316D1D2D8
+Game ZIP: 42EF97EBD30FBD1B8E03AF60523A41E8FF323DA424AD6B074D3EDF0BA712FF63
+Source kit: 7F98E9B8476C17E25103073F4DC1D014EE02B32EB759907CF04205C03D0434B7
 
 *Directed By Retch and created with Atlantean Intelligence
