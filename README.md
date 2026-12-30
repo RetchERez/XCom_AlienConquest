@@ -2,6 +2,12 @@
 
 An unofficial alien-side campaign for OpenXcom Extended. Command UFOs, build hidden bases, choose operations across Earth, and fight X-COM when it responds.
 
+<p align="center">
+<img src="media/v4/01_geoscape.png" alt="X-COM: Alien Conquest, picture 1" width="32%">
+<img src="media/v4/01_sectoid_plasma_shot.gif" alt="X-COM: Alien Conquest, picture 2" width="32%">
+<img src="media/v4/06_xcom_base_battle.png" alt="X-COM: Alien Conquest, picture 3" width="32%">
+</p>
+
 ## Download
 
 Download the single [v1.1.1 game ZIP](https://github.com/RetchERez/XCom_AlienConquest/releases/download/v1.1.1/AlienConquest_v1_1_1.zip). It contains English and Russian, with English selected by default:
